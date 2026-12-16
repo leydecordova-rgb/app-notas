@@ -5,6 +5,7 @@
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 
+
 Aplicacion web sencilla para guardar notas desde el navegador. Pensada para estudiantes que necesitan apuntar ideas rapidas sin instalar ningun programa.
 
 ## Tabla de contenidos
